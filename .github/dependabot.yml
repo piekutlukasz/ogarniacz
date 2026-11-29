@@ -6,6 +6,10 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+      # @vitest/coverage-v8 wymaga dokładnie tej samej wersji vitest; osobne PR zostawiały w lockfile zagnieżdżone duplikaty.
+      vitest:
+        patterns: ["vitest", "@vitest/*"]
     ignore:
       # Typy Node opisują API konkretnej wersji Node, więc ich wersja główna idzie razem z produkcją (Node 24, .nvmrc).
       - dependency-name: "@types/node"
