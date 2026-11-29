@@ -30,7 +30,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "fake-indexeddb": "^6.2.8",
     "tailwindcss": "^4.3.4",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2"
   }
