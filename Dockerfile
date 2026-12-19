@@ -13,7 +13,7 @@ RUN npm run build
 
 # Statyczny plik rclone z oficjalnego obrazu, dla kopii poza serwer (BACKUP_REMOTE, docs/instrukcje/BACKUP.md).
 # Wersję podbija Dependabot; obraz jest wieloarchitekturowy, więc pasuje i do amd64, i do arm64.
-FROM rclone/rclone:1.76.0 AS rclone
+FROM rclone/rclone:1.76.1 AS rclone
 
 FROM node:24-slim
 # rclone (Go) sprawdza certyfikaty systemowym magazynem, którego obraz slim nie ma. Node ma własny.
